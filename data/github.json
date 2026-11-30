@@ -1,6 +1,6 @@
 {
  "user": "CodeYouness",
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "repos_counted": 71,
  "includes_private": true,
  "languages": [
@@ -63,6 +63,13 @@
  ],
  "activity": [
   {
+   "repo": "spesometro",
+   "private": false,
+   "pushed_at": "2026-11-30T08:53:58Z",
+   "language": "Python",
+   "message": "Merge pull request #4 from CodeYouness/minimizzazione"
+  },
+  {
    "repo": null,
    "private": true,
    "pushed_at": "2026-11-28T11:31:07Z",
@@ -82,13 +89,6 @@
    "pushed_at": "2026-11-27T13:39:56Z",
    "language": "JavaScript",
    "message": "fix(telegram): the bot speaks Italian and says what it read only when it found nothing (#305)"
-  },
-  {
-   "repo": "spesometro",
-   "private": false,
-   "pushed_at": "2026-11-25T23:20:41Z",
-   "language": "Python",
-   "message": "Merge pull request #4 from CodeYouness/minimizzazione"
   },
   {
    "repo": null,
