@@ -14,6 +14,8 @@ Usage: python scripts/fetch_github_data.py [username]
 import json
 import os
 import sys
+import time
+import urllib.error
 import urllib.request
 from collections import Counter
 from datetime import date
@@ -29,12 +31,22 @@ PROFILE_TOKEN = os.environ.get("PROFILE_TOKEN", "").strip()
 TOKEN = PROFILE_TOKEN or os.environ.get("GITHUB_TOKEN", "").strip()
 
 
-def get(path: str):
+def get(path: str, attempts: int = 4):
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "profile-readme"}
     if TOKEN:
         headers["Authorization"] = f"Bearer {TOKEN}"
-    with urllib.request.urlopen(urllib.request.Request(API + path, headers=headers), timeout=30) as r:
-        return json.loads(r.read().decode("utf-8"))
+    for i in range(attempts):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(API + path, headers=headers), timeout=30) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as e:
+            # retry only transient failures (5xx, rate limit, network); 4xx like 404/409 are final
+            code = getattr(e, "code", None)
+            if (code is not None and code < 500 and code != 429) or i == attempts - 1:
+                raise
+            wait = 2 ** (i + 1)
+            print(f"GET {path} failed ({code or e}), retry in {wait}s", file=sys.stderr)
+            time.sleep(wait)
 
 
 def list_repos(user: str) -> list[dict]:
@@ -63,7 +75,12 @@ def main() -> None:
     if TOKEN:
         # exact: bytes of every language in every repo (1 call per repo)
         for r in repos:
-            for lang, n in get(f"/repos/{r['full_name']}/languages").items():
+            try:
+                repo_langs = get(f"/repos/{r['full_name']}/languages")
+            except Exception as e:  # one flaky repo shouldn't fail the whole refresh
+                print(f"skipping languages of {r['full_name']}: {e}", file=sys.stderr)
+                continue
+            for lang, n in repo_langs.items():
                 langs[lang] += n
     else:
         # cheap fallback without a token: primary language weighted by repo size
