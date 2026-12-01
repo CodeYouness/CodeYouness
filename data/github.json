@@ -1,7 +1,7 @@
 {
  "user": "CodeYouness",
- "generated": "2026-11-30",
- "repos_counted": 71,
+ "generated": "2026-12-01",
+ "repos_counted": 70,
  "includes_private": true,
  "languages": [
   {
@@ -65,9 +65,9 @@
   {
    "repo": "spesometro",
    "private": false,
-   "pushed_at": "2026-11-30T08:53:58Z",
+   "pushed_at": "2026-12-01T19:08:03Z",
    "language": "Python",
-   "message": "Merge pull request #4 from CodeYouness/minimizzazione"
+   "message": "Calendario ridatato sulla presentazione del 19/12"
   },
   {
    "repo": null,
@@ -91,16 +91,16 @@
    "message": "fix(telegram): the bot speaks Italian and says what it read only when it found nothing (#305)"
   },
   {
-   "repo": null,
-   "private": true,
-   "pushed_at": "2026-11-04T20:47:59Z",
-   "language": null,
-   "message": ""
-  },
-  {
    "repo": "PHP-training",
    "private": false,
    "pushed_at": "2024-11-18T13:44:15Z",
+   "language": "PHP",
+   "message": "minority fix"
+  },
+  {
+   "repo": "php-strong-password-generator",
+   "private": false,
+   "pushed_at": "2024-11-13T09:35:57Z",
    "language": "PHP",
    "message": "minority fix"
   }
