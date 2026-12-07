@@ -1,51 +1,51 @@
 {
  "user": "CodeYouness",
- "generated": "2026-12-01",
+ "generated": "2026-12-07",
  "repos_counted": 70,
  "includes_private": true,
  "languages": [
   {
-   "name": "JavaScript",
-   "pct": 39.7
+   "name": "Python",
+   "pct": 39.0
   },
   {
-   "name": "Python",
-   "pct": 28.9
+   "name": "JavaScript",
+   "pct": 35.9
   },
   {
    "name": "HTML",
-   "pct": 10.3
+   "pct": 8.2
   },
   {
    "name": "PHP",
-   "pct": 10.2
+   "pct": 8.1
   },
   {
    "name": "Blade",
-   "pct": 3.6
+   "pct": 2.9
   },
   {
    "name": "Jupyter Notebook",
-   "pct": 3.6
+   "pct": 2.8
   },
   {
    "name": "CSS",
-   "pct": 1.7
+   "pct": 1.4
   },
   {
    "name": "Vue",
-   "pct": 1.2
+   "pct": 1.0
   },
   {
    "name": "TypeScript",
    "pct": 0.5
   },
   {
-   "name": "SCSS",
+   "name": "Shell",
    "pct": 0.1
   },
   {
-   "name": "Shell",
+   "name": "SCSS",
    "pct": 0.1
   },
   {
@@ -63,11 +63,25 @@
  ],
  "activity": [
   {
+   "repo": "PersonalOS",
+   "private": false,
+   "pushed_at": "2026-12-07T12:42:11Z",
+   "language": "JavaScript",
+   "message": "feat(calendar): the sync reads several iCal feeds as one run (ADR 0096) (#336)"
+  },
+  {
    "repo": "spesometro",
    "private": false,
-   "pushed_at": "2026-12-01T19:08:03Z",
+   "pushed_at": "2026-12-07T12:11:00Z",
    "language": "Python",
-   "message": "Calendario ridatato sulla presentazione del 19/12"
+   "message": "Merge pull request #22: magazzino completo, account demo, matching con Haiku (S3-4, S3-5)"
+  },
+  {
+   "repo": null,
+   "private": true,
+   "pushed_at": "2026-12-05T11:31:24Z",
+   "language": "Python",
+   "message": ""
   },
   {
    "repo": null,
@@ -75,20 +89,6 @@
    "pushed_at": "2026-11-28T11:31:07Z",
    "language": "Python",
    "message": ""
-  },
-  {
-   "repo": null,
-   "private": true,
-   "pushed_at": "2026-11-28T11:27:11Z",
-   "language": "Python",
-   "message": ""
-  },
-  {
-   "repo": "PersonalOS",
-   "private": false,
-   "pushed_at": "2026-11-27T13:39:56Z",
-   "language": "JavaScript",
-   "message": "fix(telegram): the bot speaks Italian and says what it read only when it found nothing (#305)"
   },
   {
    "repo": "PHP-training",
