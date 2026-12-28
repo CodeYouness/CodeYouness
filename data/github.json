@@ -1,28 +1,28 @@
 {
  "user": "CodeYouness",
- "generated": "2026-12-21",
+ "generated": "2026-12-28",
  "repos_counted": 71,
  "includes_private": true,
  "languages": [
   {
    "name": "Python",
-   "pct": 41.4
+   "pct": 41.9
   },
   {
    "name": "JavaScript",
-   "pct": 35.0
+   "pct": 34.9
   },
   {
    "name": "HTML",
-   "pct": 7.6
+   "pct": 7.5
   },
   {
    "name": "PHP",
-   "pct": 7.6
+   "pct": 7.4
   },
   {
    "name": "Blade",
-   "pct": 2.7
+   "pct": 2.6
   },
   {
    "name": "Jupyter Notebook",
@@ -69,16 +69,16 @@
   {
    "repo": "spesometro",
    "private": false,
-   "pushed_at": "2026-12-18T21:34:52Z",
+   "pushed_at": "2026-12-28T15:37:45Z",
    "language": "Python",
-   "message": "Accesso e demo senza le scritte sull'account demo (#45)"
+   "message": "Home: abbinamenti falliti (S5-7), peso sgocciolato (S5-8) (#52)"
   },
   {
    "repo": "PersonalOS",
    "private": false,
-   "pushed_at": "2026-12-15T14:07:52Z",
+   "pushed_at": "2026-12-26T21:27:51Z",
    "language": "JavaScript",
-   "message": "feat(scalable): Wealth portfolios as balances, and a network failure is tried again (ADR 0099) (#340)"
+   "message": "fix(telegram): a tap on the reminder stops a second one (ADR 0105) (#346)"
   },
   {
    "repo": null,
